@@ -1,0 +1,70 @@
+
+<style>
+  .dashboard-container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    font-family: Arial, sans-serif;
+  }
+
+  .dashboard-container h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+  }
+
+  .dashboard-container p {
+    margin-bottom: 30px;
+    color: #666;
+    font-size: 16px;
+  }
+
+  .dashboard-buttons {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  @media (min-width: 500px) {
+    .dashboard-buttons {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .dashboard-buttons a {
+    display: block;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    transition: background 0.3s;
+  }
+
+  .btn-upload { background-color: #1e40af; }
+  .btn-upload:hover { background-color: #1e3a8a; }
+
+  .btn-resize { background-color: #ca8a04; }
+  .btn-resize:hover { background-color: #b45309; }
+
+  .btn-compress { background-color: #7c3aed; }
+  .btn-compress:hover { background-color: #6d28d9; }
+
+  .btn-logout { background-color: #dc2626; }
+  .btn-logout:hover { background-color: #b91c1c; }
+</style>
+
+<div class="dashboard-container">
+  <h2>Dashboard</h2>
+  <p>Welcome, <strong>{{ email }}</strong></p>
+
+  <div class="dashboard-buttons">
+    <a href="/resize" class="btn-resize">Resize Photo</a>
+    <a href="/" class="btn-logout">Logout</a>
+  </div>
+</div>
+
